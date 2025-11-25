@@ -1,0 +1,2 @@
+python -m celery -A src worker -l INFO
+
